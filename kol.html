@@ -102,6 +102,12 @@
       .creator-card h3 { font-size: 17px }
       .creator-card p { font-size: 14.5px }
       .seed-badge { color: var(--accent-strong); font-weight: 700; font-size: 13.5px }
+      .avatar { width: 46px; height: 46px; border-radius: 50%; display: grid; place-items: center; font-family: "Archivo", sans-serif; font-weight: 800; color: #fff; font-size: 18px }
+      .av-tiktok { background: #111111 }
+      .av-instagram { background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888) }
+      .av-youtube { background: #c4302b }
+      .contact-form label.check { display: flex; gap: 9px; align-items: center; font-weight: 500 }
+      .contact-form label.check input { width: auto }
       .faq { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 28px }
       @media (max-width: 700px) { .faq { grid-template-columns: 1fr } }
       .faq .q { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 18px 20px }
@@ -236,48 +242,57 @@
           <p class="lede" data-i18n="cw_lede">A sample of the creators we are onboarding now — micro and mid-tier reviewers who actually test products. Profiles are anonymised here on purpose.</p>
           <div class="grid">
             <article class="card creator-card">
+              <div class="avatar av-tiktok">T</div>
               <span class="chip">TikTok</span>
               <h3><span data-i18n="cat_beauty">Beauty</span> · Philippines</h3>
               <p><span data-i18n="cw_followers">Followers</span>: ~188K</p>
               <p class="seed-badge" data-i18n="cw_seed">Seeding-friendly</p>
             </article>
             <article class="card creator-card">
+              <div class="avatar av-instagram">I</div>
               <span class="chip">Instagram</span>
               <h3><span data-i18n="cat_beauty">Beauty</span> · Australia</h3>
               <p><span data-i18n="cw_followers">Followers</span>: ~473K</p>
             </article>
             <article class="card creator-card">
+              <div class="avatar av-youtube">Y</div>
               <span class="chip">YouTube</span>
               <h3><span data-i18n="cat_electronics">Consumer electronics</span> · United Kingdom</h3>
               <p><span data-i18n="cw_followers">Followers</span>: ~140K</p>
             </article>
             <article class="card creator-card">
+              <div class="avatar av-instagram">I</div>
               <span class="chip">Instagram</span>
               <h3><span data-i18n="cat_home">Home & living</span> · United States</h3>
               <p><span data-i18n="cw_followers">Followers</span>: ~240K</p>
             </article>
             <article class="card creator-card">
+              <div class="avatar av-instagram">I</div>
               <span class="chip">Instagram</span>
               <h3><span data-i18n="cat_beauty">Beauty</span> · United States</h3>
               <p><span data-i18n="cw_followers">Followers</span>: ~315K</p>
             </article>
             <article class="card creator-card">
+              <div class="avatar av-instagram">I</div>
               <span class="chip">Instagram</span>
               <h3><span data-i18n="cat_beauty">Beauty</span> · Brazil</h3>
               <p><span data-i18n="cw_followers">Followers</span>: ~38K</p>
               <p class="seed-badge" data-i18n="cw_seed">Seeding-friendly</p>
             </article>
             <article class="card creator-card">
+              <div class="avatar av-instagram">I</div>
               <span class="chip">Instagram</span>
               <h3><span data-i18n="cat_home">Home & living</span> · United States</h3>
               <p><span data-i18n="cw_followers">Followers</span>: ~110K</p>
             </article>
             <article class="card creator-card">
+              <div class="avatar av-tiktok">T</div>
               <span class="chip">TikTok</span>
               <h3><span data-i18n="cat_beauty">Beauty</span> · United States</h3>
               <p><span data-i18n="cw_followers">Followers</span>: ~7K</p>
             </article>
             <article class="card creator-card">
+              <div class="avatar av-tiktok">T</div>
               <span class="chip">TikTok</span>
               <h3><span data-i18n="cat_beauty">Beauty</span> · Philippines</h3>
               <p><span data-i18n="cw_followers">Followers</span>: ~11K</p>
@@ -396,6 +411,7 @@
                     <option value="Product only OK">Product only is fine</option>
                   </select></label>
               </div>
+              <label class="check"><input type="checkbox" name="feature_consent" value="Yes"><span data-i18n="cf_consent">You can feature my avatar and profile link on this website.</span></label>
               <label><span data-i18n="cf_msg">Anything else we should know?</span><textarea name="message" rows="3"></textarea></label>
               <button type="submit" data-i18n="cf_btn">Join the creator hub</button>
             </form>
@@ -479,8 +495,8 @@
           fq2_q: "How do creators get paid?", fq2_a: "Terms are agreed per campaign and written down before posting. We coordinate payment between brand and creator so nobody chases anybody.",
           fq3_q: "Do reviews have to be positive?", fq3_a: "No. Creators give honest opinions — that's what makes the content work. Brands get the facts checked (specs, links, codes), not the verdict.",
           fq4_q: "Which markets do you cover?", fq4_a: "We are building the network now, starting with the US, UK, EU, Southeast Asia and Latin America across TikTok, Instagram, YouTube and X. Tell us your market — if we can't cover it yet, we'll say so.",
-          cw_eyebrow: "Network Preview", cw_h2: "Inside the creator network", cw_lede: "A sample of the creators we are onboarding now — micro and mid-tier reviewers who actually test products. Profiles are anonymised here on purpose.", cw_note: "Full shortlist — names, profile links and rates — is shared after you submit a brief below. Creator contact details are never published.", cw_followers: "Followers", cw_seed: "Seeding-friendly", cat_beauty: "Beauty", cat_home: "Home & living", cat_electronics: "Consumer electronics",
-          cw_eyebrow: "达人网络预览", cw_h2: "达人网络一览", cw_lede: "这是我们正在对接的达人样本——真做产品测评的中腰部和微型达人。这里故意做了脱敏处理。", cw_note: "完整名单（名字、主页链接、报价）在你提交下方需求后提供。达人联系方式永不公开。", cw_followers: "粉丝", cw_seed: "接受寄样测评", cat_beauty: "美妆", cat_home: "家居", cat_electronics: "3C 数码",
+          cf_consent: "You can feature my avatar and profile link on this website.", cw_eyebrow: "Network Preview", cw_h2: "Inside the creator network", cw_lede: "A sample of the creators we are onboarding now — micro and mid-tier reviewers who actually test products. Profiles are anonymised here on purpose.", cw_note: "Full shortlist — names, profile links and rates — is shared after you submit a brief below. Creator contact details are never published.", cw_followers: "Followers", cw_seed: "Seeding-friendly", cat_beauty: "Beauty", cat_home: "Home & living", cat_electronics: "Consumer electronics",
+          cf_consent: "同意在官网展示我的头像和主页链接。", cw_eyebrow: "达人网络预览", cw_h2: "达人网络一览", cw_lede: "这是我们正在对接的达人样本——真做产品测评的中腰部和微型达人。这里故意做了脱敏处理。", cw_note: "完整名单（名字、主页链接、报价）在你提交下方需求后提供。达人联系方式永不公开。", cw_followers: "粉丝", cw_seed: "接受寄样测评", cat_beauty: "美妆", cat_home: "家居", cat_electronics: "3C 数码",
           ft_copy: "© 2026 StarLeap Tech LLC · Pritchett, Colorado, USA"
         },
         zh: {
