@@ -37,14 +37,14 @@
       a { color: var(--accent-strong) }
       .wrap { width: min(1160px, 100% - 40px); margin-inline: auto }
       .site-header { position: sticky; top: 0; z-index: 50; background: rgba(255,255,255,.94); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line) }
-      .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 68px }
+      .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 68px; width: min(1280px, 100% - 32px) }
       .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--text) }
       .brand-mark { width: 38px; height: 38px; border-radius: 9px; background: var(--navy); color: #fff; display: grid; place-items: center; font-family: "Archivo", sans-serif; font-weight: 800; font-size: 15px }
-      .brand-name { font-family: "Archivo", sans-serif; font-weight: 700; font-size: 17px }
+      .brand-name { font-family: "Archivo", sans-serif; font-weight: 700; font-size: 17px; white-space: nowrap }
       .brand-name span { color: var(--accent-strong) }
-      .brand-sub { display: block; font-size: 11.5px; color: var(--faint); letter-spacing: .06em; text-transform: uppercase }
+      .brand-sub { display: block; font-size: 11.5px; color: var(--faint); letter-spacing: .06em; text-transform: uppercase; white-space: nowrap }
       .main-nav { display: flex; gap: 4px; flex-wrap: wrap; align-items: center }
-      .main-nav a { color: var(--muted); text-decoration: none; font-weight: 600; font-size: 14.5px; padding: 9px 13px; border-radius: 8px }
+      .main-nav a { color: var(--muted); text-decoration: none; font-weight: 600; font-size: 14px; padding: 8px 10px; border-radius: 8px; white-space: nowrap }
       .main-nav a:hover { background: var(--bg-soft); color: var(--text) }
       .main-nav a.nav-cta { background: var(--navy); color: #fff; margin-left: 6px }
       .main-nav a.nav-cta:hover { background: var(--navy-2); color: #fff }
@@ -72,6 +72,8 @@
       .section h2 { font-size: clamp(26px, 3.4vw, 36px); margin: 10px 0 12px; max-width: 720px }
       .lede { color: var(--muted); max-width: 760px; font-size: 17px }
       .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 18px; margin-top: 30px }
+      .grid-2 { grid-template-columns: 1fr 1fr }
+      @media (max-width: 700px) { .grid-2 { grid-template-columns: 1fr } }
       .card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; display: flex; flex-direction: column; gap: 10px }
       .card h3 { font-size: 19px }
       .card p { color: var(--muted); font-size: 15.5px }
@@ -104,6 +106,17 @@
       footer nav { display: flex; gap: 16px; flex-wrap: wrap }
       footer a { color: var(--muted); text-decoration: none; font-weight: 600 }
       footer a:hover { color: var(--text) }
+
+      .nav-toggle { display: none; margin-left: auto; width: 42px; height: 42px; border: 1px solid var(--line-strong); border-radius: 9px; background: var(--surface); cursor: pointer; place-items: center; flex-direction: column; gap: 5px; padding: 0 }
+      .nav-toggle span { display: block; width: 20px; height: 2px; background: var(--text); border-radius: 2px }
+      @media (max-width: 1120px) {
+        .nav-toggle { display: grid }
+        .main-nav { display: none; position: absolute; top: 100%; left: 0; right: 0; background: #fff; flex-direction: column; align-items: stretch; gap: 2px; padding: 10px 20px 16px; border-bottom: 1px solid var(--line); box-shadow: var(--shadow) }
+        .site-header.open .main-nav { display: flex }
+        .main-nav a { padding: 11px 10px }
+        .main-nav a.nav-cta { margin: 8px 0 0 0; text-align: center }
+        .lang-switch { margin: 10px 0 0 10px }
+      }
     </style>
   </head>
   <body>
@@ -113,13 +126,14 @@
           <span class="brand-mark">SL</span>
           <span><span class="brand-name">StarLeap <span>Tech</span> LLC</span><span class="brand-sub">Software · Cloud · AI Tools</span></span>
         </a>
+        <button class="nav-toggle" type="button" aria-label="Menu"><span></span><span></span><span></span></button>
         <nav class="main-nav" aria-label="Main">
           <a href="#about" data-i18n="nav_about">About</a>
           <a href="#services" data-i18n="nav_services">Services</a>
           <a href="#products" data-i18n="nav_products">Products</a>
           <a href="/deals.html">Deal Hunter</a>
           <a href="/tech.html" data-i18n="nav_tech">Daily Tech Briefing</a>
-                <a href="/kol.html">KOL Hub</a>
+          <a href="/kol.html">KOL Hub</a>
           <a href="/guide.html">Launch Guide</a>
           <a href="/tools.html">AI Tools</a>
           <a href="#process" data-i18n="nav_process">How We Work</a>
@@ -178,7 +192,7 @@
           <p class="eyebrow" data-i18n="svc_eyebrow">Services</p>
           <h2 data-i18n="svc_h2">What we build and support</h2>
           <p class="lede" data-i18n="svc_lede">Focused services, senior-level execution, no hand-offs to juniors. If it runs in a browser or in the cloud, we can probably build it — ask us.</p>
-          <div class="grid">
+          <div class="grid grid-2">
             <article class="card">
               <span class="svc-num">01</span>
               <h3 data-i18n="s1_title">Custom Software</h3>
@@ -257,7 +271,7 @@
           <a href="#products" data-i18n="nav_products">Products</a>
           <a href="/deals.html">Global Deal Hunter</a>
           <a href="/tech.html" data-i18n="nav_tech">Daily Tech Briefing</a>
-                <a href="/kol.html">KOL Hub</a>
+          <a href="/kol.html">KOL Hub</a>
           <a href="/guide.html">Launch Guide</a>
           <a href="/tools.html">AI Tools</a>
           <a href="#contact" data-i18n="nav_contact">Contact</a>
@@ -373,6 +387,19 @@
         var btns = document.querySelectorAll("[data-lang-btn]");
         for (var i = 0; i < btns.length; i++) {
           btns[i].addEventListener("click", function () { applyLang(this.getAttribute("data-lang-btn")); });
+        }
+      })();
+    </script>
+
+    <script>
+      (function () {
+        var toggle = document.querySelector(".nav-toggle");
+        var header = document.querySelector(".site-header");
+        if (!toggle || !header) return;
+        toggle.addEventListener("click", function () { header.classList.toggle("open"); });
+        var links = header.querySelectorAll(".main-nav a");
+        for (var i = 0; i < links.length; i++) {
+          links[i].addEventListener("click", function () { header.classList.remove("open"); });
         }
       })();
     </script>
