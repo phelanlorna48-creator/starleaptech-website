@@ -82,6 +82,10 @@
       .chip { display: inline-block; font-size: 12px; font-weight: 700; padding: 3px 10px; border-radius: 999px; background: var(--accent-soft); color: var(--accent-strong); width: fit-content }
       .product-card { border: 1.5px solid var(--navy); box-shadow: var(--shadow) }
       .product-card .value { font-family: "Archivo", sans-serif; font-size: 24px; font-weight: 800; color: var(--navy) }
+      .svc-group { margin: 36px 0 0 }
+      .svc-group b { font-family: "Archivo", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 20px; display: block }
+      .svc-group span { color: var(--muted); font-size: 15px }
+      .grid.tight { margin-top: 16px }
       .svc-num { font-family: "Archivo", sans-serif; font-weight: 800; font-size: 15px; color: var(--accent-strong); background: var(--accent-soft); width: 34px; height: 34px; border-radius: 9px; display: grid; place-items: center }
       .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 18px; margin-top: 30px }
       .step { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 20px }
@@ -183,10 +187,10 @@
               <a class="btn" href="/tech.html" data-i18n="p2_btn">Read today's edition</a>
             </article>
             <article class="card product-card">
-              <span class="chip" data-i18n="p3_chip">New service</span>
+              <span class="chip" data-i18n="p3_chip">Creator network</span>
               <h3 data-i18n="p3_title">KOL Hub</h3>
-              <p class="value" data-i18n="p3_value">Creators on 4 platforms</p>
-              <p data-i18n="p3_body">Our creator-marketing hub: we match Chinese brands going global with overseas creators on TikTok, Instagram, YouTube and X — for honest product reviews, seeding and paid campaigns, managed end-to-end.</p>
+              <p class="value" data-i18n="p3_value">An onboarding creator network</p>
+              <p data-i18n="p3_body">Our creator hub and network: browse anonymised creator samples, submit a brief, and get a vetted shortlist of overseas creators on TikTok, Instagram, YouTube and X. Managed campaign execution sits under Services.</p>
               <a class="btn" href="/kol.html" data-i18n="p3_btn">Visit KOL Hub</a>
             </article>
           </div>
@@ -196,38 +200,42 @@
       <section class="section alt" id="services">
         <div class="wrap">
           <p class="eyebrow" data-i18n="svc_eyebrow">Services</p>
-          <h2 data-i18n="svc_h2">What we build and support</h2>
-          <p class="lede" data-i18n="svc_lede">Focused services, senior-level execution, no hand-offs to juniors. If it runs in a browser or in the cloud, we can probably build it — ask us.</p>
-          <div class="grid">
+          <h2 data-i18n="svc_h2">Two lines of work, one team</h2>
+          <p class="lede" data-i18n="svc_lede">We started as a technology practice. The growth line exists because our clients kept hitting the same two walls — no US entity to open accounts and run ads with, and no overseas creators to put their product in front of buyers. So we built both, with the same automation discipline as our own products.</p>
+          <p class="svc-group"><b data-i18n="ga_t">Line A — Technology &amp; Automation</b><span data-i18n="ga_s">The core practice. Deal Hunter and the Daily Tech Briefing above are its live proof: multi-source aggregation, scheduled automation, cost-first engineering.</span></p>
+          <div class="grid tight">
             <article class="card">
-              <span class="svc-num">01</span>
-              <h3 data-i18n="s1_title">Custom Software</h3>
-              <p data-i18n="s1_body">Web applications, internal tools and automation tailored to how your business actually runs — scoped tightly, built in iterations, documented so you are never locked in.</p>
+            <span class="svc-num">01</span>
+            <h3 data-i18n="s1_title">Custom Software</h3>
+            <p data-i18n="s1_body">Web applications, internal tools and automation tailored to how your business actually runs — scoped tightly, built in iterations, documented so you are never locked in. You own the source code and the accounts; delivery includes the code, deployment notes and a handover walkthrough.</p>
             </article>
             <article class="card">
-              <span class="svc-num">02</span>
-              <h3 data-i18n="s2_title">Cloud &amp; AI Tools</h3>
-              <p data-i18n="s2_body">Cloud architecture on the major platforms, AI integrations, data pipelines and monitoring. We design for cost first: the cheapest architecture that reliably does the job.</p>
+            <span class="svc-num">02</span>
+            <h3 data-i18n="s2_title">Cloud &amp; AI Tools</h3>
+            <p data-i18n="s2_body">Cloud architecture on the major platforms, AI integrations, data pipelines and monitoring. We design for cost first: the cheapest architecture that reliably does the job.</p>
             </article>
             <article class="card">
-              <span class="svc-num">03</span>
-              <h3 data-i18n="s5_title">KOL &amp; Creator Marketing</h3>
-              <p data-i18n="s5_body">Overseas influencer campaigns for brands going global: creator matching, product seeding and reviews, paid posts — negotiated, shipped, disclosed and reported by us. <a href="/kol.html">See KOL Hub</a>.</p>
+            <span class="svc-num">03</span>
+            <h3 data-i18n="s3_title">Digital Products</h3>
+            <p data-i18n="s3_body">Content and information products, subscription boards and niche tools — from first prototype to a product that updates itself on schedule, like the ones above.</p>
             </article>
             <article class="card">
-              <span class="svc-num">04</span>
-              <h3 data-i18n="s6_title">US Company Formation</h3>
-              <p data-i18n="s6_body">LLC and corporation registration in the US, with EIN application handled for you. Your registration is verifiable on the Secretary of State's official website — the paperwork founders need before banking, ads and marketplaces.</p>
+            <span class="svc-num">04</span>
+            <h3 data-i18n="s4_title">Technical Support</h3>
+            <p data-i18n="s4_body">Ongoing maintenance, fixes and small improvements for software we built — and honest assessments of software we didn't. Clear pricing, in writing, before work starts.</p>
+            </article>
+          </div>
+          <p class="svc-group"><b data-i18n="gb_t">Line B — Cross-Border Growth &amp; US Setup</b><span data-i18n="gb_s">For founders and brands selling into the US and other overseas markets.</span></p>
+          <div class="grid tight">
+            <article class="card">
+            <span class="svc-num">01</span>
+            <h3 data-i18n="s5_title">KOL &amp; Creator Marketing</h3>
+            <p data-i18n="s5_body">The managed side of KOL Hub. We run your overseas creator campaign end-to-end: matching from our creator network, negotiation, sample shipping, content and disclosure checks, and a closing report with links, views and cost per result. Every creator is screened for fake followers, audience country and real engagement before we propose them. <a href="/kol.html">See KOL Hub</a>.</p>
             </article>
             <article class="card">
-              <span class="svc-num">05</span>
-              <h3 data-i18n="s3_title">Digital Products</h3>
-              <p data-i18n="s3_body">Content and information products, subscription boards and niche tools — from first prototype to a product that updates itself on schedule, like the ones above.</p>
-            </article>
-            <article class="card">
-              <span class="svc-num">06</span>
-              <h3 data-i18n="s4_title">Technical Support</h3>
-              <p data-i18n="s4_body">Ongoing maintenance, fixes and small improvements for software we built — and honest assessments of software we didn't. Clear pricing, in writing, before work starts.</p>
+            <span class="svc-num">02</span>
+            <h3 data-i18n="s6_title">US Company Formation</h3>
+            <p data-i18n="s6_body">LLC and corporation registration in the US, with the EIN application handled for you. Colorado filings are typically completed in 1–3 business days; EIN timing varies and is slower for non-US owners. You receive the Articles of Organization, the EIN confirmation letter and a Secretary of State record you can verify online. Registered-agent and annual-report costs are quoted up front — no surprise renewals. This is administrative assistance, not legal or tax advice.</p>
             </article>
           </div>
         </div>
@@ -242,7 +250,7 @@
             <div class="fact"><span data-i18n="f1_k">Company</span><b>StarLeap Tech LLC</b></div>
             <div class="fact"><span data-i18n="f2_k">Registered</span><b data-i18n="f2_v">Colorado, USA · April 2026</b></div>
             <div class="fact"><span data-i18n="f3_k">Office</span><b>131 Railroad St, Pritchett, CO 81064</b></div>
-            <div class="fact"><span data-i18n="f4_k">Focus</span><b data-i18n="f4_v">Software · Cloud &amp; AI · Digital products</b></div>
+            <div class="fact"><span data-i18n="f4_k">Focus</span><b data-i18n="f4_v">Software, AI &amp; Automation · Cross-Border Growth · US Entity Setup</b></div>
           </div>
         </div>
       </section>
@@ -270,6 +278,7 @@
               <p><b data-i18n="c_email">Email</b><br><a href="mailto:moniqueibrahima940@gmail.com">moniqueibrahima940@gmail.com</a></p>
               <p><b data-i18n="c_phone">Phone / WhatsApp</b><br><a href="tel:+12082107415">+1 (208) 210-7415</a> · <a href="https://wa.me/12082107415" target="_blank" rel="noopener" data-i18n="c_wa">Chat on WhatsApp</a></p>
               <p><b data-i18n="c_addr">Address</b><br>StarLeap Tech LLC<br>131 Railroad St, Pritchett, CO 81064, USA</p>
+              <p><b data-i18n="c_reply_h">Reply time</b><br><span data-i18n="c_reply">We reply within one business day. We work in English and Chinese, by email or WhatsApp — whichever you start with is fine.</span></p>
               <p class="note" data-i18n="c_note">We read every inquiry ourselves. If your message is about one of our products, mention which one — it helps us route it faster.</p>
             </div>
             <form class="contact-form" action="https://api.web3forms.com/submit" method="POST"><input type="hidden" name="access_key" value="6b6eba7f-71c0-428f-9d7f-10eba1dee89a"><input type="hidden" name="subject" value="New inquiry from starleaptech.dpdns.org"><input type="checkbox" name="botcheck" style="display:none"><label><span data-i18n="fm_name">Your name</span><input type="text" name="name" required></label><label><span data-i18n="fm_email">Your email</span><input type="email" name="email" required></label><label><span data-i18n="fm_company">Company</span><input type="text" name="company"></label><label><span data-i18n="fm_msg">How can we help?</span><textarea name="message" rows="5" required></textarea></label><button type="submit" data-i18n="fm_btn">Send Inquiry</button></form>
@@ -289,6 +298,9 @@
           <a href="/tech.html" data-i18n="nav_tech">Daily Tech Briefing</a>
           <a href="/kol.html">KOL Hub</a>
           <a href="/tools.html">AI Tools</a>
+          <a href="/privacy.html">Privacy Policy</a>
+          <a href="/terms.html">Terms of Service</a>
+          <a href="/disclaimer.html">Disclaimer</a>
           <a href="#contact" data-i18n="nav_contact">Contact</a>
         </nav>
       </div>
@@ -317,20 +329,21 @@
           p2_value: "New edition every morning",
           p2_body: "Our daily digest of global technology news — AI, chips, cloud infrastructure and tech capital — every story linked to its original source, published in Chinese and English. A new edition goes out every morning.",
           p2_btn: "Read today's edition",
-          p3_chip: "New service", p3_title: "KOL Hub", p3_value: "Creators on 4 platforms",
-          p3_body: "Our creator-marketing hub: we match Chinese brands going global with overseas creators on TikTok, Instagram, YouTube and X — for honest product reviews, seeding and paid campaigns, managed end-to-end.",
+          p3_chip: "Creator network", p3_title: "KOL Hub", p3_value: "An onboarding creator network",
+          p3_body: "Our creator hub and network: browse anonymised creator samples, submit a brief, and get a vetted shortlist of overseas creators on TikTok, Instagram, YouTube and X. Managed campaign execution sits under Services.",
           p3_btn: "Visit KOL Hub",
-          svc_eyebrow: "Services", svc_h2: "What we build and support",
-          svc_lede: "Focused services, senior-level execution, no hand-offs to juniors. If it runs in a browser or in the cloud, we can probably build it — ask us.",
-          s1_title: "Custom Software", s1_body: "Web applications, internal tools and automation tailored to how your business actually runs — scoped tightly, built in iterations, documented so you are never locked in.",
+          svc_eyebrow: "Services", svc_h2: "Two lines of work, one team",
+          svc_lede: "We started as a technology practice. The growth line exists because our clients kept hitting the same two walls — no US entity to open accounts and run ads with, and no overseas creators to put their product in front of buyers. So we built both, with the same automation discipline as our own products.",
+          ga_t: "Line A — Technology & Automation", ga_s: "The core practice. Deal Hunter and the Daily Tech Briefing above are its live proof: multi-source aggregation, scheduled automation, cost-first engineering.", gb_t: "Line B — Cross-Border Growth & US Setup", gb_s: "For founders and brands selling into the US and other overseas markets.", c_reply: "We reply within one business day. We work in English and Chinese, by email or WhatsApp — whichever you start with is fine.",
+          s1_title: "Custom Software", s1_body: "Web applications, internal tools and automation tailored to how your business actually runs — scoped tightly, built in iterations, documented so you are never locked in. You own the source code and the accounts; delivery includes the code, deployment notes and a handover walkthrough.",
           s2_title: "Cloud & AI Tools", s2_body: "Cloud architecture on the major platforms, AI integrations, data pipelines and monitoring. We design for cost first: the cheapest architecture that reliably does the job.",
           s3_title: "Digital Products", s3_body: "Content and information products, subscription boards and niche tools — from first prototype to a product that updates itself on schedule, like the ones above.",
-          s5_title: "KOL & Creator Marketing", s5_body: "Overseas influencer campaigns for brands going global: creator matching, product seeding and reviews, paid posts — negotiated, shipped, disclosed and reported by us. <a href=\"/kol.html\">See KOL Hub</a>.",
-          s6_title: "US Company Formation", s6_body: "LLC and corporation registration in the US, with EIN application handled for you. Your registration is verifiable on the Secretary of State's official website — the paperwork founders need before banking, ads and marketplaces.",
+          s5_title: "KOL & Creator Marketing", s5_body: "The managed side of KOL Hub. We run your overseas creator campaign end-to-end: matching from our creator network, negotiation, sample shipping, content and disclosure checks, and a closing report with links, views and cost per result. Every creator is screened for fake followers, audience country and real engagement before we propose them. <a href=\"/kol.html\">See KOL Hub</a>.",
+          s6_title: "US Company Formation", s6_body: "LLC and corporation registration in the US, with the EIN application handled for you. Colorado filings are typically completed in 1–3 business days; EIN timing varies and is slower for non-US owners. You receive the Articles of Organization, the EIN confirmation letter and a Secretary of State record you can verify online. Registered-agent and annual-report costs are quoted up front — no surprise renewals. This is administrative assistance, not legal or tax advice.",
           s4_title: "Technical Support", s4_body: "Ongoing maintenance, fixes and small improvements for software we built — and honest assessments of software we didn't. Clear pricing, in writing, before work starts.",
           about_eyebrow: "About", about_h2: "A small technology company, built for the way business runs today",
           about_lede: "StarLeap Tech LLC is a Colorado limited liability company formed in April 2026. We work online-first with clients and partners worldwide, and we hold ourselves to a simple standard: ship real things, keep them running, and say plainly what they cost. Our own products — a deal-intelligence board and a daily tech briefing — run on the same stack and discipline we offer to clients.",
-          f1_k: "Company", f2_k: "Registered", f2_v: "Colorado, USA · April 2026", f3_k: "Office", f4_k: "Focus", f4_v: "Software · Cloud & AI · Digital products",
+          f1_k: "Company", f2_k: "Registered", f2_v: "Colorado, USA · April 2026", f3_k: "Office", f4_k: "Focus", f4_v: "Software, AI & Automation · Cross-Border Growth · US Entity Setup",
           proc_eyebrow: "How We Work", proc_h2: "A straightforward process, from idea to ongoing support",
           st1_b: "1 · Scope", st1_p: "You tell us what you need. We reply with a written scope, a fixed price or a clear rate, and a timeline — before any work starts.",
           st2_b: "2 · Build", st2_p: "We build in short iterations and show progress as we go, so there are no surprises at the end.",
@@ -338,7 +351,7 @@
           st4_b: "4 · Support", st4_p: "We stay available for fixes, updates and the next iteration — on terms agreed up front.",
           ct_eyebrow: "Contact", ct_h2: "Talk to us about your project",
           ct_lede: "Tell us what you are trying to build or fix. Business inquiries: please include your company name, a short description of what you need, and your preferred timeline.",
-          c_email: "Email", c_phone: "Phone / WhatsApp", c_wa: "Chat on WhatsApp", c_addr: "Address",
+          c_reply_h: "Reply time", c_email: "Email", c_phone: "Phone / WhatsApp", c_wa: "Chat on WhatsApp", c_addr: "Address",
           c_note: "We read every inquiry ourselves. If your message is about one of our products, mention which one — it helps us route it faster.",
           fm_name: "Your name", fm_email: "Your email", fm_company: "Company", fm_msg: "How can we help?", fm_btn: "Send Inquiry",
           ft_copy: "© 2026 StarLeap Tech LLC · Pritchett, Colorado, USA"
@@ -363,20 +376,21 @@
           p2_value: "每天早晨出新一期",
           p2_body: "我们每天整理的全球科技新闻 —— AI、芯片、云基础设施与科技资本，每条都链接到原文出处，中英文双语发布。每天早晨更新一期。",
           p2_btn: "读今天这期",
-          p3_chip: "新服务", p3_title: "KOL Hub · 海外达人合作", p3_value: "覆盖 4 大平台的达人网络",
-          p3_body: "我们的达人营销专栏：把出海的中国品牌和 TikTok、Instagram、YouTube、X 上的海外达人对接起来——真实测评、寄样置换、付费推广，全程托管。",
+          p3_chip: "达人网络", p3_title: "KOL Hub · 海外达人合作", p3_value: "达人网络持续扩充中",
+          p3_body: "我们的达人专栏与网络：看脱敏达人样本、提交需求、拿到筛过的海外达人名单（TikTok、Instagram、YouTube、X）。全托管执行在「服务」区。",
           p3_btn: "去看看 KOL 专栏",
-          svc_eyebrow: "服务", svc_h2: "我们开发与支持什么",
-          svc_lede: "聚焦的服务、资深级的执行、不转手给新手。只要是跑在浏览器或云上的东西，我们大概率能做 —— 先问问我们。",
-          s1_title: "定制软件", s1_body: "网页应用、内部工具与自动化，按你业务真实的运转方式来做 —— 范围收紧、分步迭代、文档齐全，你永远不会被供应商锁死。",
+          svc_eyebrow: "服务", svc_h2: "两条主线，一个团队",
+          svc_lede: "我们本业是技术。增长这条线，是被客户反复撞上的两堵墙推出来的——没有美国主体，开不了户、投不了广告；没有海外达人，产品到不了买家面前。所以我们把这两块也做成了服务，用的还是做自家产品的那套自动化纪律。",
+          ga_t: "主线 A — 技术与自动化", ga_s: "核心底座。上面的 Deal Hunter 和每日科技讯息就是活证明：多源聚合、定时自动化、成本优先的工程方式。", gb_t: "主线 B — 出海增长与美区落地", gb_s: "面向把产品卖到美国及其他海外市场的创始人与品牌。", c_reply: "我们 1 个工作日内回复。支持中文和英文沟通，邮件或 WhatsApp 都可以——你用哪个开始都行。",
+          s1_title: "定制软件", s1_body: "按你业务真实的运转方式做网页应用、内部工具与自动化——范围收紧、分步迭代、文档齐全。源码和账号都归你，交付包含代码、部署说明和一次交接讲解。",
           s2_title: "云与 AI 工具", s2_body: "主流云平台架构、AI 集成、数据管道与监控。先算成本再设计：用最便宜的架构，可靠地把事情办成。",
           s3_title: "数字产品", s3_body: "内容与信息产品、订阅看板与小众工具 —— 从第一个原型，到能按计划自我更新的产品，就像上面那两个。",
-          s5_title: "KOL 与达人营销", s5_body: "为出海品牌做海外达人推广：达人匹配、寄样测评、付费帖——谈判、寄样、披露、复盘都由我们跟进。<a href=\"/kol.html\">看 KOL 专栏</a>。",
-          s6_title: "美国公司注册", s6_body: "代办美国 LLC 与股份公司注册，含 EIN 申请。注册信息可在州务卿官网公开查询——开银行账户、投广告、上平台之前，创始人先要备齐的这套文件。",
+          s5_title: "KOL 与达人营销", s5_body: "KOL Hub 的全托管一侧。你的海外达人推广我们全程跑：从达人网络匹配、谈判、寄样、内容与披露把关，到附链接、播放和单条成本的结案报告。推荐前每个达人都查刷粉、受众国家和真实互动。<a href=\"/kol.html\">看 KOL 专栏</a>。",
+          s6_title: "美国公司注册", s6_body: "代办美国 LLC 与股份公司注册，含 EIN 申请。科罗拉多州 filing 通常 1–3 个工作日办结；EIN 时效因申请人情况而异、非美国申请人会更慢。你会拿到组织章程、EIN 确认函和可在州务卿官网核验的记录。注册代理与年审费用事先书面说清，没有隐藏续费。本项为行政文书协助，不构成法律或税务建议。",
           s4_title: "技术支持", s4_body: "为我们开发的软件提供持续维护、修复与小步改进；不是我们做的软件，也给诚实的评估。价格在开工前书面说清。",
           about_eyebrow: "关于", about_h2: "一家为今天的做生意方式而生的小科技公司",
           about_lede: "StarLeap Tech LLC 是 2026 年 4 月在科罗拉多成立的有限责任公司。我们远程优先，与全球客户和伙伴合作，标准只有一条：做真实的东西、让它持续跑着、把价格说在明处。我们自己的产品 —— 羊毛情报看板和每日科技简报 —— 跑在与给客户用的同一套技术栈和纪律上。",
-          f1_k: "公司", f2_k: "注册", f2_v: "美国科罗拉多 · 2026 年 4 月", f3_k: "地址", f4_k: "方向", f4_v: "软件 · 云与 AI · 数字产品",
+          f1_k: "公司", f2_k: "注册", f2_v: "美国科罗拉多 · 2026 年 4 月", f3_k: "地址", f4_k: "方向", f4_v: "软件、AI 与自动化 · 出海增长 · 美国主体设立",
           proc_eyebrow: "合作方式", proc_h2: "从想法到长期支持，一条直线",
           st1_b: "1 · 定范围", st1_p: "你告诉我们需要什么。开工之前，我们书面回复范围、固定价格或清晰费率，以及时间表。",
           st2_b: "2 · 开发", st2_p: "我们小步迭代，边做边给你看进展，最后不会有意外。",
@@ -384,7 +398,7 @@
           st4_b: "4 · 支持", st4_p: "我们继续负责修复、更新和下一版 —— 条件事先说好。",
           ct_eyebrow: "联系", ct_h2: "跟我们聊聊你的项目",
           ct_lede: "告诉我们你想做什么、或想修什么。商务咨询请附上公司名、需求简述和期望的时间表。",
-          c_email: "邮箱", c_phone: "电话 / WhatsApp", c_wa: "用 WhatsApp 联系", c_addr: "地址",
+          c_reply_h: "回复时效", c_email: "邮箱", c_phone: "电话 / WhatsApp", c_wa: "用 WhatsApp 联系", c_addr: "地址",
           c_note: "每封咨询我们都亲自看。如果是关于某个产品的事，注明是哪个产品，能帮我们更快分流。",
           fm_name: "你的名字", fm_email: "你的邮箱", fm_company: "公司", fm_msg: "需要我们帮什么？", fm_btn: "发送咨询",
           ft_copy: "© 2026 StarLeap Tech LLC · 美国科罗拉多 Pritchett"
