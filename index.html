@@ -102,7 +102,7 @@
       .contact-lines b { color: var(--text) }
       .contact-form { display: grid; gap: 12px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px }
       .contact-form label { font-weight: 600; font-size: 14px; display: grid; gap: 6px }
-      .contact-form input, .contact-form textarea { font: inherit; padding: 11px 13px; border: 1px solid var(--line-strong); border-radius: 9px; background: #fff; color: var(--text) }
+      .contact-form input, .contact-form textarea, .contact-form select { font: inherit; padding: 11px 13px; border: 1px solid var(--line-strong); border-radius: 9px; background: #fff; color: var(--text) }
       .contact-form button { font: inherit; font-weight: 700; background: var(--navy); color: #fff; border: 0; border-radius: 9px; padding: 12px 22px; cursor: pointer; justify-self: start }
       .contact-form button:hover { background: var(--navy-2) }
       .note { color: var(--faint); font-size: 14px }
@@ -154,7 +154,7 @@
         <div class="wrap">
           <p class="kicker" data-i18n="hero_kicker">StarLeap Tech LLC · Colorado, USA</p>
           <h1 data-i18n="hero_h1">Software, cloud and AI tools — built lean, <em>shipped for real</em>.</h1>
-          <p class="sub" data-i18n="hero_sub">We are a small Colorado technology company. We build custom software and cloud &amp; AI tools for businesses, run our own public products — and now a creator hub that matches brands going global with overseas KOLs.</p>
+          <p class="sub" data-i18n="hero_sub">We are a small Colorado technology company. We build custom software and cloud &amp; AI tools for businesses, run our own public products — and now a creator hub that matches brands going global with overseas KOLs, helping cross-border teams go from US entity setup to overseas growth.</p>
           <div class="hero-ctas">
             <a class="btn" href="#contact" data-i18n="hero_cta1">Start a project</a>
             <a class="btn ghost" href="#products" data-i18n="hero_cta2">See our live products</a>
@@ -177,7 +177,7 @@
               <span class="chip" data-i18n="p1_chip">Live product</span>
               <h3 data-i18n="p1_title">Global Deal Hunter</h3>
               <p class="value" data-i18n="p1_value">540+ offers · $2.5M+ tracked</p>
-              <p data-i18n="p1_body">A global deal-intelligence board: verified free cloud credits, AI tool trials, startup programs, bank and crypto bonuses. Every entry is checked against the official source before it is marked verified, and the board is re-swept every 4 hours. (Figures as of Dec 3, 2026 — see the live board for the latest.)</p>
+              <p data-i18n="p1_body">A global deal-intelligence board: verified free cloud credits, AI tool trials, startup programs, bank and crypto bonuses. Every entry is checked against the official source before it is marked verified, and the board is re-swept every 4 hours. (Figures as of <span class="dh-date"></span> — see the live board for the latest.)</p>
               <a class="btn" href="/deals.html" data-i18n="p1_btn">Open the board</a>
             </article>
             <article class="card product-card">
@@ -282,7 +282,7 @@
               <p><b data-i18n="c_reply_h">Reply time</b><br><span data-i18n="c_reply">We reply within one business day. We work in English and Chinese, by email or WhatsApp — whichever you start with is fine.</span></p>
               <p class="note" data-i18n="c_note">We read every inquiry ourselves. If your message is about one of our products, mention which one — it helps us route it faster.</p>
             </div>
-            <form class="contact-form" action="https://api.web3forms.com/submit" method="POST"><input type="hidden" name="access_key" value="6b6eba7f-71c0-428f-9d7f-10eba1dee89a"><input type="hidden" name="subject" value="New inquiry from starleaptech.dpdns.org"><input type="checkbox" name="botcheck" style="display:none"><label><span data-i18n="fm_name">Your name</span><input type="text" name="name" required></label><label><span data-i18n="fm_email">Your email</span><input type="email" name="email" required></label><label><span data-i18n="fm_company">Company</span><input type="text" name="company"></label><label><span data-i18n="fm_msg">How can we help?</span><textarea name="message" rows="5" required></textarea></label><button type="submit" data-i18n="fm_btn">Send Inquiry</button></form>
+            <form class="contact-form" action="https://api.web3forms.com/submit" method="POST"><input type="hidden" name="access_key" value="6b6eba7f-71c0-428f-9d7f-10eba1dee89a"><input type="hidden" name="subject" value="New inquiry from starleaptech.dpdns.org"><input type="checkbox" name="botcheck" style="display:none"><label><span data-i18n="fm_name">Your name</span><input type="text" name="name" required></label><label><span data-i18n="fm_email">Your email</span><input type="email" name="email" required></label><label><span data-i18n="fm_company">Company</span><input type="text" name="company"></label><label><span data-i18n="fm_type">Inquiry type</span><select name="inquiry_type"><option value="Custom software & AI tools" data-i18n="fm_t1">Custom software & AI tools</option><option value="KOL & creator marketing" data-i18n="fm_t2">KOL & creator marketing</option><option value="US company formation" data-i18n="fm_t3">US company formation</option><option value="Product inquiry" data-i18n="fm_t4">Product inquiry (Deal Hunter / Tech Briefing / KOL Hub)</option><option value="Other" data-i18n="fm_t5">Other</option></select></label><label><span data-i18n="fm_msg">How can we help?</span><textarea name="message" rows="5" required></textarea></label><button type="submit" data-i18n="fm_btn">Send Inquiry</button></form>
           </div>
         </div>
       </section>
@@ -314,7 +314,7 @@
           nav_about: "About", nav_services: "Services", nav_products: "Products", nav_process: "How We Work", nav_contact: "Contact", nav_tech: "Daily Tech Briefing",
           hero_kicker: "StarLeap Tech LLC · Colorado, USA",
           hero_h1: "Software, cloud and AI tools — built lean, <em>shipped for real</em>.",
-          hero_sub: "We are a small Colorado technology company. We build custom software and cloud & AI tools for businesses, run our own public products — and now a creator hub that matches brands going global with overseas KOLs.",
+          hero_sub: "We are a small Colorado technology company. We build custom software and cloud & AI tools for businesses, run our own public products — and now a creator hub that matches brands going global with overseas KOLs, helping cross-border teams go from US entity setup to overseas growth.",
           hero_cta1: "Start a project", hero_cta2: "See our live products",
           stat1_b: "Est. 2026", stat1_s: "Registered in Colorado, USA",
           stat2_b: "3 live products", stat2_s: "Updated daily & every 4 hours",
@@ -323,7 +323,7 @@
           prod_lede: "The best proof of how we work is what we ship. The products below are free to use, run on our own stack, and are updated on a fixed schedule.",
           p1_chip: "Live product", p1_title: "Global Deal Hunter",
           p1_value: "540+ offers · $2.5M+ tracked",
-          p1_body: "A global deal-intelligence board: verified free cloud credits, AI tool trials, startup programs, bank and crypto bonuses. Every entry is checked against the official source before it is marked verified, and the board is re-swept every 4 hours. (Figures as of Dec 3, 2026 — see the live board for the latest.)",
+          p1_body: "A global deal-intelligence board: verified free cloud credits, AI tool trials, startup programs, bank and crypto bonuses. Every entry is checked against the official source before it is marked verified, and the board is re-swept every 4 hours. (Figures as of <span class=\"dh-date\"></span> — see the live board for the latest.)",
           p1_btn: "Open the board",
           p2_chip: "Daily briefing", p2_title: "每日科技讯息 · Daily Tech Briefing",
           p2_value: "New edition every morning",
@@ -353,7 +353,7 @@
           ct_lede: "Tell us what you are trying to build or fix. Business inquiries: please include your company name, a short description of what you need, and your preferred timeline.",
           c_reply_h: "Reply time", c_email: "Email", c_phone: "Phone / WhatsApp", c_wa: "Chat on WhatsApp", c_addr: "Address",
           c_note: "We read every inquiry ourselves. If your message is about one of our products, mention which one — it helps us route it faster.",
-          fm_name: "Your name", fm_email: "Your email", fm_company: "Company", fm_msg: "How can we help?", fm_btn: "Send Inquiry",
+          fm_name: "Your name", fm_email: "Your email", fm_company: "Company", fm_type: "Inquiry type", fm_t1: "Custom software & AI tools", fm_t2: "KOL & creator marketing", fm_t3: "US company formation", fm_t4: "Product inquiry (Deal Hunter / Tech Briefing / KOL Hub)", fm_t5: "Other", fm_msg: "How can we help?", fm_btn: "Send Inquiry",
           ft_copy: "© 2026 StarLeap Tech LLC · Pritchett, Colorado, USA"
         },
         zh: {
@@ -361,7 +361,7 @@
           nav_about: "关于", nav_services: "服务", nav_products: "产品", nav_process: "合作方式", nav_contact: "联系我们", nav_tech: "每日科技讯息",
           hero_kicker: "StarLeap Tech LLC · 美国科罗拉多",
           hero_h1: "软件、云与 AI 工具 —— 小而精，<em>真交付</em>。",
-          hero_sub: "我们是一家科罗拉多的小型科技公司，为企业定制软件与云端 AI 工具，也运营自己的公开产品 —— 现在还多了一个达人专栏，把出海品牌和海外 KOL 对接起来。",
+          hero_sub: "我们是一家科罗拉多的小型科技公司，为企业定制软件与云端 AI 工具，也运营自己的公开产品 —— 现在还多了一个达人专栏，把出海品牌和海外 KOL 对接起来，帮出海团队从美区主体搭建一路走到海外增长。",
           hero_cta1: "发起一个项目", hero_cta2: "看看我们的产品",
           stat1_b: "成立于 2026", stat1_s: "美国科罗拉多州注册",
           stat2_b: "3 个产品在线运行", stat2_s: "每日 / 每 4 小时更新",
@@ -370,7 +370,7 @@
           prod_lede: "检验我们做事方式的最好证据，就是我们交付的东西。下面这些产品都免费使用，跑在我们自己的技术栈上，按固定节奏更新。",
           p1_chip: "在线产品", p1_title: "Global Deal Hunter · 全球羊毛情报",
           p1_value: "540+ 条在榜 · 已追踪 $2.5M+",
-          p1_body: "全球羊毛情报看板：已核实的免费云额度、AI 工具试用、创业公司计划、银行与加密货币奖励。每条在标「已验证」前都会回官方来源核对，看板每 4 小时自动巡检一遍。（数字截至 2026 年 12 月 3 日 —— 最新数据看实时看板。）",
+          p1_body: "全球羊毛情报看板：已核实的免费云额度、AI 工具试用、创业公司计划、银行与加密货币奖励。每条在标「已验证」前都会回官方来源核对，看板每 4 小时自动巡检一遍。（数字截至 <span class=\"dh-date\"></span> —— 最新数据看实时看板。）",
           p1_btn: "打开看板",
           p2_chip: "每日简报", p2_title: "每日科技讯息 · Daily Tech Briefing",
           p2_value: "每天早晨出新一期",
@@ -400,7 +400,7 @@
           ct_lede: "告诉我们你想做什么、或想修什么。商务咨询请附上公司名、需求简述和期望的时间表。",
           c_reply_h: "回复时效", c_email: "邮箱", c_phone: "电话 / WhatsApp", c_wa: "用 WhatsApp 联系", c_addr: "地址",
           c_note: "每封咨询我们都亲自看。如果是关于某个产品的事，注明是哪个产品，能帮我们更快分流。",
-          fm_name: "你的名字", fm_email: "你的邮箱", fm_company: "公司", fm_msg: "需要我们帮什么？", fm_btn: "发送咨询",
+          fm_name: "你的名字", fm_email: "你的邮箱", fm_company: "公司", fm_type: "咨询类型", fm_t1: "定制软件与 AI 工具", fm_t2: "KOL 与达人营销", fm_t3: "美国公司注册", fm_t4: "产品咨询（Deal Hunter / 科技讯息 / KOL Hub）", fm_t5: "其他", fm_msg: "需要我们帮什么？", fm_btn: "发送咨询",
           ft_copy: "© 2026 StarLeap Tech LLC · 美国科罗拉多 Pritchett"
         }
       };
@@ -418,6 +418,11 @@
           btns[j].classList.toggle("active", btns[j].getAttribute("data-lang-btn") === lang);
         }
         try { localStorage.setItem("sl-lang", lang); } catch (e) {}
+        var now = new Date();
+        var months = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+        var dateStr = lang === "zh" ? (now.getFullYear() + " 年 " + (now.getMonth() + 1) + " 月 " + now.getDate() + " 日") : (months[now.getMonth()] + " " + now.getDate() + ", " + now.getFullYear());
+        var dhs = document.querySelectorAll(".dh-date");
+        for (var k = 0; k < dhs.length; k++) dhs[k].textContent = dateStr;
       }
       (function () {
         var saved = "en";
