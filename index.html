@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="light dark" />
-    <meta name="description" content="StarLeap Tech LLC is a Colorado-based software company building custom software, cloud & AI tools and digital products — including Global Deal Hunter and a daily tech briefing." />
+    <meta name="description" content="StarLeap Tech LLC is a Colorado-based software company building custom software, cloud & AI tools and digital products — including Global Deal Hunter and a daily tech briefing — plus overseas creator matching for brands going global through our KOL Hub." />
     <link rel="icon" href="/favicon.ico" sizes="any">
     <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -13,7 +13,7 @@
     <meta name="Impact-Site-Verification" content="b7675505-b619-409c-90bd-64cf395a8e23" />
     <link rel="canonical" href="https://www.starleaptech.dpdns.org/">
     <meta property="og:title" content="StarLeap Tech LLC — Software, Cloud & AI Tools">
-    <meta property="og:description" content="A Colorado software company building custom software, cloud & AI tools and digital products. Home of Global Deal Hunter and 每日科技讯息.">
+    <meta property="og:description" content="A Colorado software company building custom software, cloud & AI tools and digital products, with overseas creator matching for brands going global. Home of Global Deal Hunter, our daily tech briefing and KOL Hub.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://www.starleaptech.dpdns.org/">
     <meta property="og:image" content="https://www.starleaptech.dpdns.org/icon-512.png">
@@ -67,6 +67,7 @@
       .hero-stat { background: var(--navy-2); border: 1px solid #22385e; border-radius: 12px; padding: 14px 18px; min-width: 180px }
       .hero-stat b { display: block; font-family: "Archivo", sans-serif; font-size: 21px; color: #fff }
       .hero-stat span { color: #a9bccd; font-size: 13.5px }
+      section[id] { scroll-margin-top: 84px }
       .section { padding: 64px 0 }
       .section.alt { background: var(--bg-soft) }
       .eyebrow { color: var(--accent-strong); font-weight: 700; letter-spacing: .07em; text-transform: uppercase; font-size: 12.5px }
@@ -129,17 +130,17 @@
       <div class="wrap header-inner">
         <a class="brand" href="/">
           <span class="brand-mark">SL</span>
-          <span><span class="brand-name">StarLeap <span>Tech</span> LLC</span><span class="brand-sub">Software · Cloud · AI Tools</span></span>
+          <span><span class="brand-name">StarLeap <span>Tech</span> LLC</span><span class="brand-sub" data-i18n="brand_sub">Software · Cloud · AI Tools</span></span>
         </a>
         <button class="nav-toggle" type="button" aria-label="Menu"><span></span><span></span><span></span></button>
         <nav class="main-nav" aria-label="Main">
           <a href="#about" data-i18n="nav_about">About</a>
           <a href="#services" data-i18n="nav_services">Services</a>
           <a href="#products" data-i18n="nav_products">Products</a>
-          <a href="/deals.html">Deal Hunter</a>
+          <a href="/deals.html" data-i18n="nav_deals">Deal Hunter</a>
           <a href="/tech.html" data-i18n="nav_tech">Daily Tech Briefing</a>
-          <a href="/kol.html">KOL Hub</a>
-          <a href="/tools.html">AI Tools</a>
+          <a href="/kol.html" data-i18n="nav_kol">KOL Hub</a>
+          <a href="/tools.html" data-i18n="nav_tools">AI Tools</a>
           <a href="#process" data-i18n="nav_process">How We Work</a>
           <a href="#contact" class="nav-cta" data-i18n="nav_contact">Contact</a>
           <span class="lang-switch" role="group" aria-label="Language">
@@ -182,7 +183,7 @@
             </article>
             <article class="card product-card">
               <span class="chip" data-i18n="p2_chip">Daily briefing</span>
-              <h3 data-i18n="p2_title">每日科技讯息 · Daily Tech Briefing</h3>
+              <h3 data-i18n="p2_title">Daily Tech Briefing</h3>
               <p class="value" data-i18n="p2_value">New edition every morning</p>
               <p data-i18n="p2_body">Our daily digest of global technology news — AI, chips, cloud infrastructure and tech capital — every story linked to its original source, published in Chinese and English. A new edition goes out every morning.</p>
               <a class="btn" href="/tech.html" data-i18n="p2_btn">Read today's edition</a>
@@ -295,13 +296,13 @@
           <a href="#about" data-i18n="nav_about">About</a>
           <a href="#services" data-i18n="nav_services">Services</a>
           <a href="#products" data-i18n="nav_products">Products</a>
-          <a href="/deals.html">Global Deal Hunter</a>
+          <a href="/deals.html" data-i18n="ft_deals">Global Deal Hunter</a>
           <a href="/tech.html" data-i18n="nav_tech">Daily Tech Briefing</a>
-          <a href="/kol.html">KOL Hub</a>
-          <a href="/tools.html">AI Tools</a>
-          <a href="/privacy.html">Privacy Policy</a>
-          <a href="/terms.html">Terms of Service</a>
-          <a href="/disclaimer.html">Disclaimer</a>
+          <a href="/kol.html" data-i18n="nav_kol">KOL Hub</a>
+          <a href="/tools.html" data-i18n="nav_tools">AI Tools</a>
+          <a href="/privacy.html" data-i18n="ft_privacy">Privacy Policy</a>
+          <a href="/terms.html" data-i18n="ft_terms">Terms of Service</a>
+          <a href="/disclaimer.html" data-i18n="ft_disclaimer">Disclaimer</a>
           <a href="#contact" data-i18n="nav_contact">Contact</a>
         </nav>
       </div>
@@ -325,7 +326,7 @@
           p1_value: "540+ offers · $2.5M+ tracked",
           p1_body: "A global deal-intelligence board: verified free cloud credits, AI tool trials, startup programs, bank and crypto bonuses. Every entry is checked against the official source before it is marked verified, and the board is re-swept every 4 hours. (Figures as of <span class=\"dh-date\"></span> — see the live board for the latest.)",
           p1_btn: "Open the board",
-          p2_chip: "Daily briefing", p2_title: "每日科技讯息 · Daily Tech Briefing",
+          p2_chip: "Daily briefing", p2_title: "Daily Tech Briefing",
           p2_value: "New edition every morning",
           p2_body: "Our daily digest of global technology news — AI, chips, cloud infrastructure and tech capital — every story linked to its original source, published in Chinese and English. A new edition goes out every morning.",
           p2_btn: "Read today's edition",
@@ -354,6 +355,7 @@
           c_reply_h: "Reply time", c_email: "Email", c_phone: "Phone / WhatsApp", c_wa: "Chat on WhatsApp", c_addr: "Address",
           c_note: "We read every inquiry ourselves. If your message is about one of our products, mention which one — it helps us route it faster.",
           fm_name: "Your name", fm_email: "Your email", fm_company: "Company", fm_type: "Inquiry type", fm_t1: "Custom software & AI tools", fm_t2: "KOL & creator marketing", fm_t3: "US company formation", fm_t4: "Product inquiry (Deal Hunter / Tech Briefing / KOL Hub)", fm_t5: "Other", fm_msg: "How can we help?", fm_btn: "Send Inquiry",
+          brand_sub: "Software · Cloud · AI Tools", nav_deals: "Deal Hunter", nav_kol: "KOL Hub", nav_tools: "AI Tools", ft_deals: "Global Deal Hunter", ft_privacy: "Privacy Policy", ft_terms: "Terms of Service", ft_disclaimer: "Disclaimer",
           ft_copy: "© 2026 StarLeap Tech LLC · Pritchett, Colorado, USA"
         },
         zh: {
@@ -401,6 +403,7 @@
           c_reply_h: "回复时效", c_email: "邮箱", c_phone: "电话 / WhatsApp", c_wa: "用 WhatsApp 联系", c_addr: "地址",
           c_note: "每封咨询我们都亲自看。如果是关于某个产品的事，注明是哪个产品，能帮我们更快分流。",
           fm_name: "你的名字", fm_email: "你的邮箱", fm_company: "公司", fm_type: "咨询类型", fm_t1: "定制软件与 AI 工具", fm_t2: "KOL 与达人营销", fm_t3: "美国公司注册", fm_t4: "产品咨询（Deal Hunter / 科技讯息 / KOL Hub）", fm_t5: "其他", fm_msg: "需要我们帮什么？", fm_btn: "发送咨询",
+          brand_sub: "软件 · 云 · AI 工具", nav_deals: "Deal Hunter", nav_kol: "KOL Hub", nav_tools: "AI 工具", ft_deals: "Global Deal Hunter · 全球羊毛情报", ft_privacy: "隐私政策", ft_terms: "服务条款", ft_disclaimer: "免责声明",
           ft_copy: "© 2026 StarLeap Tech LLC · 美国科罗拉多 Pritchett"
         }
       };
